@@ -44,6 +44,4 @@ npm install
 npm run dev
 ```
 
-4. Acesse no navegador: [http://localhost:5173](http://localhost:5173) (Vite).
-
-Vida longa e próspera 🚀
+4. Acesse no navegador: [http://localhost:5173](http://localhost:5173) (Vite).🚀
