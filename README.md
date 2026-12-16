@@ -18,10 +18,11 @@ Um projeto prático desenvolvido com o intuito de estudar certas funcionalidades
 O desenvolvimento do projeto aborda as seguintes técnicas e tecnologias:
 
 * **useState, useRef e useEffect**: Gerenciamento de estado, referenciar elementos que não precisam de renderização adicional e persistência no localStorage
-* **useContext**: Contexto global para compartilhar estado das tarefas. O nome hook **use**
+* **useContext**: Contexto global para compartilhar estado das tarefas. O novo hook **use**
 * **Componentização**: Componentes reutilizáveis como Button, FabButton, Dialog, TodoForm, TodoItem e TodoGroup
 * **Estilização com CSS Modules**: Organização dos estilos por componente
 * **Manipulação de formulários controlados**
+* **Form Action**: A novidade, devido ao React Compiler, de submeter dados do formulário 
 * **Persistência local com localStorage**: Salva as tarefas mesmo fechando o app
 * **Ícones SVG personalizados**
 * **Boas práticas de organização de código**
@@ -44,13 +45,5 @@ npm run dev
 ```
 
 4. Acesse no navegador: [http://localhost:5173](http://localhost:5173) (Vite).
-
-## 📚 Mais informações do curso
-
-Curtiu o projeto e quer aprender na prática? O passo a passo completo faz parte do segundo ccurso da carreira React da Alura, com foco em experiência real de desenvolvimento, boas práticas e refatoração progressiva.
-
-Se quiser experimentar, explore o código e customize o checklist do seu jeito!
-
----
 
 Vida longa e próspera 🚀
