@@ -1,6 +1,6 @@
 # App de Checklist de Estudos
 
-Um projeto prático desenvolvido passo a passo para quem já tem o básico de ReactJS e quer evoluir para construir aplicações mais organizadas, escaláveis e com experiência moderna. Ao longo do curso, criamos um app de checklist para organizar estudos, tarefas e o que mais precisar.
+Um projeto prático desenvolvido com o intuito de estudar certas funcionalidades do ReactJS em sua versão 19. Seu objetivo é ser um app de checklist para organizar estudos, tarefas e o que mais precisar.
 
 ## 🔨 Funcionalidades do projeto
 
@@ -17,8 +17,8 @@ Um projeto prático desenvolvido passo a passo para quem já tem o básico de Re
 
 O desenvolvimento do projeto aborda as seguintes técnicas e tecnologias:
 
-* **useState e useEffect**: Gerenciamento de estado e persistência no localStorage
-* **useContext**: Contexto global para compartilhar estado das tarefas
+* **useState, useRef e useEffect**: Gerenciamento de estado, referenciar elementos que não precisam de renderização adicional e persistência no localStorage
+* **useContext**: Contexto global para compartilhar estado das tarefas. O nome hook **use**
 * **Componentização**: Componentes reutilizáveis como Button, FabButton, Dialog, TodoForm, TodoItem e TodoGroup
 * **Estilização com CSS Modules**: Organização dos estilos por componente
 * **Manipulação de formulários controlados**
